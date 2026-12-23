@@ -1,0 +1,9 @@
+[package]
+name = "rust-boykisser-timer"
+version = "0.1.0"
+edition = "2024"
+description = "A Boykisser-themed focus timer"
+license = "MIT"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
